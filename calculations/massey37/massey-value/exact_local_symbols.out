@@ -1,0 +1,25 @@
+  ***   Warning: new maximum stack size = 8000012288 (7629.406 Mbytes).
+v_pr(et) = 592  (divisible by 37: 1)
+v(u1 - 1) = 38  (a 37th power of a unit is = Teichmueller mod pr^38)
+check alpha0^37 = et: v(diff) = 942
+apol minimum p-valuation = -20
+apol valuation correction for arguments in pi^16: -160
+unit root check: v(alpha0u^37 - ups) = 350
+r = 0: v(P(x)) = 1068, v(Q(theta)) = 344, v(theta) = 0
+r = 1: v(P(x)) = 1068, v(Q(theta)) = 344, v(theta) = 0
+Q(theta_r) valuations min over r: 344
+y_i precision proven at least pi^122; symbol logarithms are computed modulo pi^38
+Local v_pi(Ny−u9) = 308
+#test elements g = a + b zeta: 108
+Exact check: (beta)=(20129,zeta-9838)^37
+Marked ideal nonsplitting witness: eta_5^544=zeta^6 mod a
+rank of exact local quotient coordinates = 36
+  *** idealfactor: Warning: increasing stack size to 16000000.
+All 108 exact symbol checks agree for beta5(b32)
+All 108 exact symbol checks agree for eta27
+E1 log coordinates: [3, 24, 14, 17, 27, 29, 23, 8, 21, 29, 22, 5, 36, 35, 9, 8, 20, 26, 0, 34, 14, 14, 33, 7, 27, 34, 5, 13, 29, 20, 6, 33, 30, 36, 36, 6]
+E2 log coordinates: [24, 12, 24, 30, 34, 36, 3, 13, 16, 3, 35, 28, 18, 8, 1, 31, 5, 24, 35, 13, 3, 3, 34, 25, 1, 15, 5, 6, 20, 29, 27, 14, 5, 18, 4, 14]
+beta5 local symbol functional: [0, 0, 19, 15, 6, 3, 35, 29, 26, 24, 16, 19, 34, 31, 3, 33, 33, 15, 12, 29, 32, 27, 20, 26, 27, 19, 6, 31, 11, 31, 24, 6, 2, 0, 0, 0]
+eta27 local symbol functional: [0, 0, 9, 36, 14, 19, 18, 29, 9, 12, 24, 27, 23, 16, 19, 27, 10, 15, 17, 33, 4, 34, 14, 16, 11, 12, 8, 25, 0, 0, 0, 0, 0, 0, 0, 0]
+C=36 Q=23 Q/C modulo 37=14
+First-E binomial symbol against eta27=0

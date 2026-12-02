@@ -1,0 +1,8 @@
+p = 7, n = 2, K = 6
+  T^2 x I + handle, Iwahori fields: kappa = S_C at 8/8 (control, alpha alone: 1)
+p = 11, n = 2, K = 7
+  T^2 x I + handle, Iwahori fields: kappa = S_C at 8/8 (control, alpha alone: 2)
+
+real	0m4.711s
+user	0m4.695s
+sys	0m0.013s

@@ -1,0 +1,5 @@
+p = 5: dim H^1(SL_2(F_p), sl_2) <= (1, 5, 'ok with x^2') ; dim H^1(SL_2(Z/p^2), sl_2) <= (1, 5, 'ok with x^2')
+p = 7: dim H^1(SL_2(F_p), sl_2) <= (0, 5, 'ok with x^2') ; dim H^1(SL_2(Z/p^2), sl_2) <= (0, 5, 'ok with x^2')
+p = 11: dim H^1(SL_2(F_p), sl_2) <= (0, 5, 'ok with x^2') ; dim H^1(SL_2(Z/p^2), sl_2) <= (0, 5, 'ok with x^2')
+p = 13: dim H^1(SL_2(F_p), sl_2) <= (0, 5, 'ok with x^2') ; dim H^1(SL_2(Z/p^2), sl_2) <= (0, 5, 'ok with x^2')
+p = 17: dim H^1(SL_2(F_p), sl_2) <= (0, 5, 'ok with x^2') ; dim H^1(SL_2(Z/p^2), sl_2) <= (0, 5, 'ok with x^2')

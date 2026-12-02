@@ -1,0 +1,19 @@
+p = 7, n = 2, degrees up to 6, A' = p^2 Z/p^4
+  (1) omega p^2-valued on PP x nn 20/20 (control on PP x PP 4), skew on nn 20/20, cocycle identity 20/20
+  (2) dc = 0 on P at 4/4 random quadruples; values divisible by p^2: 20/20
+  (3) commuting triples in P (not small): c = - tr X[Y,Z] at 4 (with sign +: 4; nonzero: 0) of 4
+  (7) so_3 relations True, flat True, identity True; value on the tautological field = 1715 (p^3/4 up to sign: True); so p(p^2-1) c([SL_2(Z_p)]) = +- p^3/4, c([SL_2(Z_p)])/p^2 = +- 1/(4(p^2-1)) is a unit
+p = 11, n = 2, degrees up to 7, A' = p^2 Z/p^4
+  (1) omega p^2-valued on PP x nn 20/20 (control on PP x PP 2), skew on nn 20/20, cocycle identity 20/20
+  (2) dc = 0 on P at 4/4 random quadruples; values divisible by p^2: 20/20
+  (3) commuting triples in P (not small): c = - tr X[Y,Z] at 4 (with sign +: 4; nonzero: 0) of 4
+  (7) so_3 relations True, flat True, identity True; value on the tautological field = 10648 (p^3/4 up to sign: True); so p(p^2-1) c([SL_2(Z_p)]) = +- p^3/4, c([SL_2(Z_p)])/p^2 = +- 1/(4(p^2-1)) is a unit
+p = 11, n = 3, degrees up to 10, A' = p^2 Z/p^6
+  (1) omega p^2-valued on PP x nn 20/20 (control on PP x PP 3), skew on nn 20/20, cocycle identity 20/20
+  (2) dc = 0 on P at 2/2 random quadruples; values divisible by p^2: 10/10
+  (3) commuting triples in P (not small): c = - tr X[Y,Z] at 4 (with sign +: 4; nonzero: 0) of 4
+  (7) so_3 relations True, flat True, identity True; value on the tautological field = 1328338 (p^3/4 up to sign: True); so p(p^2-1) c([SL_2(Z_p)]) = +- p^3/4, c([SL_2(Z_p)])/p^2 = +- 1/(4(p^2-1)) is a unit
+
+real	5m38.979s
+user	5m38.424s
+sys	0m0.509s

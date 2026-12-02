@@ -1,0 +1,9 @@
+p = 7, n = 2
+  Heisenberg, X not small: value = - tr [X,Y]^2/2 at 6/6 (nonzero 5; control, sign +: 1)
+  lens spaces, X not small: sum c(x,x^i,x) = - p^n tr X^2/2 at 2/2 (nonzero 2)
+p = 11, n = 2
+  Heisenberg, X not small: value = - tr [X,Y]^2/2 at 6/6 (nonzero 4; control, sign +: 2)
+
+real	0m31.014s
+user	0m30.957s
+sys	0m0.048s

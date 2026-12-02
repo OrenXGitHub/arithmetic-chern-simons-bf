@@ -1,0 +1,19 @@
+Z_7, n = 2
+  D: D(z)+D(1-z)=0 8/8, D(z)+D(1/z)=0 8/8, five-term relation 8/8, divisible by w^2 8/8
+  Dhat: cocycle on five decorations modulo w^n, values modulo w^{2n}: 8/8 (control, D of the lifts without correction: 2)
+Z_11, n = 2
+  D: D(z)+D(1-z)=0 8/8, D(z)+D(1/z)=0 8/8, five-term relation 8/8, divisible by w^2 8/8
+  Dhat: cocycle on five decorations modulo w^n, values modulo w^{2n}: 8/8 (control, D of the lifts without correction: 1)
+Z_7, n = 3
+  D: D(z)+D(1-z)=0 8/8, D(z)+D(1/z)=0 8/8, five-term relation 8/8, divisible by w^2 8/8
+  Dhat: cocycle on five decorations modulo w^n, values modulo w^{2n}: 8/8 (control, D of the lifts without correction: 0)
+F_7[[eps]], n = 3
+  D: D(z)+D(1-z)=0 8/8, D(z)+D(1/z)=0 8/8, five-term relation 8/8, divisible by w^2 8/8
+  Dhat: cocycle on five decorations modulo w^n, values modulo w^{2n}: 8/8 (control, D of the lifts without correction: 3)
+F_11[[eps]], n = 5
+  D: D(z)+D(1-z)=0 8/8, D(z)+D(1/z)=0 8/8, five-term relation 8/8, divisible by w^2 8/8
+  Dhat: cocycle on five decorations modulo w^n, values modulo w^{2n}: 8/8 (control, D of the lifts without correction: 0)
+
+real	0m0.084s
+user	0m0.077s
+sys	0m0.005s

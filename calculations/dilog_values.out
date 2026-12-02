@@ -1,0 +1,19 @@
+(1) p-adic volume of the figure-eight knot complement, 2 D(zeta_6):
+    p = 7: valuation 2, leading digit 2
+    p = 13: valuation 2, leading digit 7
+    p = 19: valuation 2, leading digit 15
+    p = 31: valuation 2, leading digit 10
+    p = 37: valuation 2, leading digit 19
+    p = 43: valuation 2, leading digit 30
+    p = 61: valuation 2, leading digit 39
+    p = 67: valuation 2, leading digit 25
+    p = 73: valuation 2, leading digit 50
+    p = 79: valuation 2, leading digit 74
+    p = 97: valuation 2, leading digit 43
+(2) pro-p Iwahori group of SL_2(Z_p):
+    p = 7: relations zero: True True ; f = -49 = -p^2: True
+    p = 37: relations zero: True True ; f = -1369 = -p^2: True
+(3) dependence on the residue:
+    p = 7, n = 2: D(z) = D(z + p^n y) mod p^{n+1}: 30/30 ; mod p^{n+2}: 12/30
+    p = 11, n = 2: D(z) = D(z + p^n y) mod p^{n+1}: 30/30 ; mod p^{n+2}: 2/30
+    p = 7, n = 3: D(z) = D(z + p^n y) mod p^{n+1}: 30/30 ; mod p^{n+2}: 18/30
